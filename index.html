@@ -129,14 +129,6 @@
   .hero-bottom p{max-width:520px;font-size:clamp(17px,1.5vw,20px);color:var(--ink-2)}
   .hero-actions{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}
 
-  /* ---------- Marquee ---------- */
-  .marquee{overflow:hidden;white-space:nowrap;padding:22px 0;background:var(--accent);color:var(--bg);transform:rotate(-1.5deg);margin:40px -20px 0}
-  .marquee-track{display:inline-flex;animation:marquee 28s linear infinite}
-  .marquee-track span{font-family:"Bricolage Grotesque";font-weight:700;font-size:clamp(24px,3.4vw,44px);display:inline-flex;align-items:center;padding-right:40px;gap:40px}
-  .marquee-track span::after{content:"";width:14px;height:14px;border-radius:50%;background:var(--sage)}
-  .marquee:hover .marquee-track{animation-play-state:paused}
-  @keyframes marquee{to{transform:translateX(-50%)}}
-
   /* ---------- Sections ---------- */
   section{padding:150px 0}
   .sec-head{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;margin-bottom:72px}
